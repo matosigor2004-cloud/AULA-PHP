@@ -1,0 +1,341 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    font-family: 'Montserrat', sans-serif;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* ====================== HEADER ====================== */
+header {
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.logo h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #00ff9d;
+}
+
+.btn-mobile {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* ====================== MAIN ====================== */
+main {
+    padding: 40px 20px;
+}
+
+/* Produtos - Grid de Cards */
+.produtos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px 0;
+    background: #0a0a0a;
+}
+
+.card {
+    width: 300px;
+    height: 340px;
+    background: #1a1a1a;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 128, 0.3);
+    border: 1px solid rgba(0, 0, 255, 0.15);
+    transition: all 0.4s ease;
+    border-radius: 16px;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 128, 0.5);
+    border-color: #0000ff;
+}
+
+.cima {
+    height: 65%;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cima img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .cima img {
+    transform: scale(1.08);
+}
+
+.baixo {
+    height: 35%;
+    padding: 16px 18px;
+    background: linear-gradient(135deg, #000080, #0000b3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+
+.descricao {
+    font-size: 0.98rem;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    flex-grow: 1;
+}
+
+.preco {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #00ff9d;
+    margin: 8px 0;
+}
+
+.btn-comprar {
+    background: white;
+    color: #000080;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-comprar:hover {
+    background: #0000ff;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ====================== HERO ====================== */
+.hero {
+    height: 100vh;
+    min-height: 600px;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), 
+                url('https://source.unsplash.com/random/1920x1080/?car,race,supercar') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+.cta-button {
+    padding: 14px 40px;
+    font-size: 1.2rem;
+    background: #00ff9d;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.08);
+    background: #00cc7a;
+}
+
+/* ====================== CONTEÚDO ====================== */
+.conteudo {
+    padding: 80px 20px;
+    text-align: center;
+    background: #111;
+}
+
+.conteudo h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #00ff9d;
+}
+
+.conteudo p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.15rem;
+}
+
+/* ====================== FORMULÁRIO ====================== */
+.formulario {
+    max-width: 520px;
+    margin: 40px auto;
+    background: rgba(20, 20, 40, 0.9);
+    padding: 45px 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(0, 0, 128, 0.4);
+    border: 1px solid rgba(0, 0, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.formulario h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 1.9rem;
+}
+
+.formulario input,
+.formulario select,
+.formulario button {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.12);
+    transition: all 0.3s ease;
+}
+
+.formulario input::placeholder,
+.formulario select option {
+    color: #aaa;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    outline: none;
+    border-color: #00ff9d;
+    box-shadow: 0 0 0 3px rgba(0, 255, 157, 0.2);
+}
+
+.formulario button {
+    background: linear-gradient(135deg, #0000ff, #000080);
+    color: white;
+    font-weight: 600;
+    font-size: 1.15rem;
+    padding: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.formulario button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 255, 0.4);
+}
+
+/* Radios */
+.radio-group {
+    display: flex;
+    gap: 30px;
+    margin: 15px 0 25px;
+    color: #ccc;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 1.05rem;
+}
+
+/* ====================== FOOTER ====================== */
+footer {
+    text-align: center;
+    padding: 2.5rem 20px;
+    background: #0f0f0f;
+    color: #888;
+    border-top: 1px solid #222;
+}
+
+/* ====================== RESPONSIVO ====================== */
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+    
+    .btn-mobile {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .card {
+        width: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .produtos-grid {
+        padding: 20px 10px;
+    }
+}
