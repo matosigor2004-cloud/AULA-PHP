@@ -15,10 +15,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
          'descricao' => $_POST['descricao'],
          'imagem' => $_POST['imagem'],
     ];
-};
+    header('Location: produtos.php?produtoadd=1');
+exit;
 
+
+}
 
 ?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -34,6 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 </head>
 
 <body>
+
     <?php
     require 'partials/header.php';
     ?>

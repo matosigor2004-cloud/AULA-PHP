@@ -5,7 +5,11 @@ include_once 'initi.php';
 //print_r($categorias);
 //print_r($produtos_base);
 //print '<>'
-   ?>
+
+if (isset($_GET['produtoadd'])&& $_GET['prodtuoadd ===1']) {
+    print '<p class="aviso">Produto adicionado com sucesso!!!</p>';
+}
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 
